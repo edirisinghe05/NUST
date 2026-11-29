@@ -151,7 +151,7 @@ export const assignmentDriveLinks: Record<string, string> = {
   "BCJ 2201.03": "https://drive.google.com/file/d/1vk0H-zJWtU16PSmnFYJGM23KA9p0syiU/view?usp=drive_link", // Comparative Criminal Justice Systems
   "BCJ 2202.03": "https://drive.google.com/file/d/1cqTuPgUPY5c1nYTXNcnyp1qdye_OP1IA/view?usp=drive_link", // Correction and Rehabilitation
   "BCJ 2103.03": "https://drive.google.com/file/d/17ox1RpZ177X-eEEkO5fAAlGXh4KflFhF/view?usp=sharing", // Criminal Law II
-  "BCJ 2204.03": "https://drive.google.com/", // Disaster Management
+  "BCJ 2204.03": "https://drive.google.com/file/d/1yaFw-nVPm5BW_PvjSP_7HpuwUIqyzyeg/view?usp=sharing", // Disaster Management
   "BCJ 2203.03": "https://drive.google.com/", // Academic Writing
 };
 
@@ -165,7 +165,8 @@ export const assignmentDriveLinks: Record<string, string> = {
 export const assignmentDueDates: Record<string, string> = {
   "BCJ 2201.03": "12-10", // Comparative Criminal Justice Systems
   "BCJ 2202.03": "11-24", // Correction and Rehabilitation
-  "BCJ 2202.03": "12-10", // Criminal Law II
+  "BCJ 2103.03": "12-10", // Criminal Law II
+  "BCJ 2204.03": "12-01", // Disaster Management
   "BCJ 2101.03": "12-10", // Advanced Criminology
 };
 
