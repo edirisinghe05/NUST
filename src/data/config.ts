@@ -163,11 +163,11 @@ export const assignmentDriveLinks: Record<string, string> = {
 // ═══════════════════════════════════════════════════════════════
 
 export const assignmentDueDates: Record<string, string> = {
-  "BCJ 2201.03": "12-10", // Comparative Criminal Justice Systems
+  "BCJ 2201.03": "12-18", // Comparative Criminal Justice Systems
   "BCJ 2202.03": "11-24", // Correction and Rehabilitation
-  "BCJ 2103.03": "12-10", // Criminal Law II
+  "BCJ 2103.03": "12-18", // Criminal Law II
   "BCJ 2204.03": "12-01", // Disaster Management
-  "BCJ 2101.03": "12-10", // Advanced Criminology
+  "BCJ 2101.03": "12-18", // Advanced Criminology
 };
 
 // ═══════════════════════════════════════════════════════════════
